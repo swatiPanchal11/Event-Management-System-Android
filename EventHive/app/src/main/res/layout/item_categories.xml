@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/_5sdp"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:id="@+id/rootContainer"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:padding="@dimen/_8sdp"
+        android:background="@drawable/filter_shape"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/ivImage"
+        android:src="@drawable/music_filter"
+        android:layout_width="@dimen/_18sdp"
+        android:layout_marginStart="@dimen/_5sdp"
+        android:layout_height="@dimen/_18sdp"/>
+
+    <TextView
+        android:id="@+id/tvText"
+        android:text="Music"
+        android:textSize="@dimen/_12sdp"
+        android:layout_marginHorizontal="@dimen/_6sdp"
+        android:fontFamily="@font/poppins_medium"
+        android:textColor="@color/black"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+</LinearLayout>

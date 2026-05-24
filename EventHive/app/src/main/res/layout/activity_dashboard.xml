@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pageBack"
+    android:orientation="vertical"
+    tools:context=".Activity.DashboardActivity">
+
+    <FrameLayout
+        android:id="@+id/fragment_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/bottomBar" />
+
+    <me.ibrahimsn.lib.SmoothBottomBar
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_50sdp"
+        android:layout_alignParentBottom="true"
+        app:backgroundColor="@color/placeholder"
+        app:badgeColor="@color/colorBadge"
+        app:corners="top_left|bottom_right"
+        app:iconSize="@dimen/_18sdp"
+        app:iconTint="#C8FFFFFF"
+        app:iconTintActive="#FFFFFF"
+        app:indicatorColor="#2DFFFFFF"
+        app:indicatorRadius="@dimen/_50sdp"
+        app:itemFontFamily="@font/poppins_medium"
+        app:itemPadding="10dp"
+        app:menu="@menu/menu_bottom"
+        app:sideMargins="10dp"
+        app:textColor="@color/colorTextPrimary"
+        app:textSize="14sp" />
+
+
+</RelativeLayout>

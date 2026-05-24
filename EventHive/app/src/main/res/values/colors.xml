@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="editBackground">#E7DBEF</color>
+    <color name="purple_shade_edit">#F3F1F3</color>
+    <color name="blue">#3058E2</color>
+    <color name="btnBackground">#49225B</color>
+    <color name="placeholder">#6E3482</color>
+    <color name="subtitle">#A56ABD</color>
+    <color name="pageBack">#F5EBFA</color>
+    <color name="tabBAck">#E7DBEF</color>
+
+    <color name="offWhite">#F6F6F6</color>
+    <color name="colorPrimary">#432fbf</color>
+    <color name="colorPrimaryDark">#432fbf</color>
+    <color name="colorAccent">#D81B60</color>
+
+    <color name="colorTextPrimary">#ffffff</color>
+    <color name="colorTextSecondary">#A3FFFFFF</color>
+    <color name="colorBadge">#f4d415</color>
+
+    <color name="grey">#D3D3D3</color>
+    <color name="light_grey">#FAF9F6</color>
+    <color name="purple_10">#1A49225B</color>
+    <color name="purple_20">#1A49225B</color>
+
+    <color name="calendar_purple">#5B2D8B</color>
+    <color name="calendar_purple_light">#E6DAF3</color>
+    <color name="calendar_text_white">#FFFFFF</color>
+
+    <color name="gray">#8A8A8A</color>
+    <color name="gray_light">#B0B0B0</color>
+
+    <color name="purple_700">#6A1B9A</color> <!-- Deep purple, matches trendy UI -->
+    <color name="gray_dark">#4F4F4F</color>  <!-- Soft dark gray for text -->
+
+    <color name="light_gray">#B0B0B0</color>
+    <color name="dark_gray">#555555</color>
+
+    <color name="border_active_color">@color/btnBackground</color> <!-- red border -->
+
+    <color name="opacity_btnback_80">#CC49225B</color>
+    <color name="opacity_subtitle_80">#CCA56ABD</color>
+
+    <color name="purple_dark_20">#3349225B</color>
+    <color name="purple_light_20">#33A56ABD</color>
+
+    <color name="purple_dark_40">#6649225B</color>
+    <color name="lime_green">#32CD32</color>
+
+
+
+</resources>

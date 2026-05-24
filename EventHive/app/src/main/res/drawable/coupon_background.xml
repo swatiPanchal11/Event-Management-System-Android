@@ -1,0 +1,8 @@
+<!-- res/drawable/coupon_background.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:endColor="#8e44ad"
+        android:angle="0"/>
+    <corners android:radius="8dp"/> <!-- optional: rounded corners -->
+</shape>

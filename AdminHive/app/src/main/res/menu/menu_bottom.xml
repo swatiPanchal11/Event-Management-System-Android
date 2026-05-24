@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/first_fragment"
+        android:title=""
+        android:contentDescription="@string/menu_dashboard"
+        android:icon="@drawable/ic_home"/>
+
+    <item
+        android:id="@+id/second_fragment"
+        android:title=""
+        android:contentDescription=""
+        android:icon="@drawable/ic_calendar"/>
+
+    <item
+        android:id="@+id/third_fragment"
+        android:title=""
+        android:contentDescription="@string/menu_store"
+        android:icon="@drawable/ic_messenger"/>
+
+    <item
+        android:id="@+id/fourth_fragment"
+        android:title=""
+        android:contentDescription="@string/menu_store"
+        android:icon="@drawable/ic_coupons"/>
+
+
+</menu>

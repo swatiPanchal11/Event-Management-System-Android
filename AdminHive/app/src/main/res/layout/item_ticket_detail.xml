@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+
+<!--    <TextView-->
+<!--        android:id="@+id/txtTicketTitle"-->
+<!--        android:layout_width="0dp"-->
+<!--        android:layout_weight="1"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text=""-->
+<!--        android:textColor="@color/black"-->
+<!--        android:textSize="@dimen/_10sdp"-->
+<!--        android:fontFamily="@font/gilroy_bold"/>-->
+
+    <TextView
+        android:id="@+id/txtTicketType"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="Type"
+        android:textColor="@color/gray"
+        android:textSize="@dimen/_10sdp"
+        android:fontFamily="@font/poppins_medium"/>
+
+    <TextView
+        android:id="@+id/txtQuantity"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="x1"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_10sdp"
+        android:gravity="center"/>
+
+    <TextView
+        android:id="@+id/txtPrice"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:layout_height="wrap_content"
+        android:text="₹199"
+        android:textColor="@color/black"
+        android:textSize="@dimen/_10sdp"
+        android:gravity="center"/>
+</LinearLayout>

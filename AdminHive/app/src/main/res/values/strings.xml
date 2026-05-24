@@ -1,0 +1,22 @@
+<resources>
+
+    <string name="app_name">AdminHive</string>
+
+    <!-- Supabase -->
+    <string name="supabase_url">YOUR_SUPABASE_URL</string>
+    <string name="supabase_anon_key">YOUR_SUPABASE_ANON_KEY</string>
+
+    <!-- Google Auth -->
+    <string name="web_client_id">YOUR_WEB_CLIENT_ID</string>
+
+    <!-- Admin -->
+    <string name="admin_id">YOUR_ADMIN_ID</string>
+
+    <!-- Drawer -->
+    <string name="open">Open Drawer</string>
+    <string name="close">Close Drawer</string>
+
+    <!-- Placeholder -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

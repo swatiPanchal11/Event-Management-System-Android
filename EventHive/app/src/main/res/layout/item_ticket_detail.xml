@@ -1,0 +1,42 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:weightSum="4">
+
+    <TextView
+        android:id="@+id/txtTicketTitle"
+        android:layout_width="0dp"
+        android:layout_weight="1.5"
+        android:layout_height="wrap_content"
+        android:text="Ticket Name"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:id="@+id/txtTicketType"
+        android:layout_width="0dp"
+        android:layout_weight="0.8"
+        android:layout_height="wrap_content"
+        android:text="Type"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/gray"/>
+
+    <TextView
+        android:id="@+id/txtQuantity"
+        android:layout_width="0dp"
+        android:layout_weight="0.5"
+        android:layout_height="wrap_content"
+        android:text="x1"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/black"/>
+
+    <TextView
+        android:id="@+id/txtPrice"
+        android:layout_width="0dp"
+        android:layout_weight="1.2"
+        android:layout_height="wrap_content"
+        android:text="₹199"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/black"/>
+</LinearLayout>

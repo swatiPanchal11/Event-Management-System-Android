@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="textSize">13dp</dimen>
+
+    <dimen name="paddingVertical">6dp</dimen>
+    <dimen name="paddingHorixontal">13dp</dimen>
+
+    <dimen name="marginHorixontal">6dp</dimen>
+    <dimen name="marginVertical">5dp</dimen>
+    <dimen name="_8sdp" tools:ignore="ResourceCycle">@dimen/_8sdp</dimen>
+    <dimen name="_100sdp" tools:ignore="ResourceCycle">@dimen/_100sdp</dimen>
+    <dimen name="banner_height">@dimen/_440sdp</dimen>
+    <dimen name="_1sdp" tools:ignore="ResourceCycle">@dimen/_1sdp</dimen>
+    <dimen name="_2sdp" tools:ignore="ResourceCycle">@dimen/_2sdp</dimen>
+    <dimen name="_4sdp" tools:ignore="ResourceCycle">@dimen/_4sdp</dimen>
+    <dimen name="_10sdp" tools:ignore="ResourceCycle">@dimen/_10sdp</dimen>
+    <dimen name="grid_spacing">12dp</dimen>
+
+
+</resources>

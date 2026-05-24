@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">EventHive</string>
+    <!-- Strings used for fragments for navigation -->
+
+    <string name="supabase_url">https://ffnzaxoasoehbqkzinld.supabase.co</string>
+    <string name="supabase_anon_key">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZmbnpheG9hc29laGJxa3ppbmxkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjYxMTc0MDUsImV4cCI6MjA4MTY5MzQwNX0.inIDNL9lwSsWqx05O1k_rWf-bdWLePn_yPIn2iggLeI</string>
+    <string name="web_client_id">484904344770-q1g3c70o08rlku8an1n987mp7se73dqo.apps.googleusercontent.com</string>
+    <string name="supabase_service_role_key">eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZmbnpheG9hc29laGJxa3ppbmxkIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2NjExNzQwNSwiZXhwIjoyMDgxNjkzNDA1fQ.fTvddDBGMePXOkAoD4KQk0bu6StUBURNqzN-SKZy6hk</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Strings used for fragments for navigation -->
+
+
+</resources>

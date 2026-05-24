@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawerLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.DashboardActivity">
+
+    <!-- MAIN CONTENT (UNCHANGED) -->
+    <RelativeLayout
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/pageBack"
+        android:orientation="vertical">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:elevation="4dp"
+            app:titleTextColor="@android:color/white"/>
+
+        <!-- Dynamic title TextView -->
+        <TextView
+            android:id="@+id/toolbarTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:layout_centerHorizontal="true"
+            android:textColor="@color/btnBackground"
+            android:textSize="@dimen/_20sdp"
+            android:fontFamily="@font/carterone_regular"
+            android:text="Dashboard" />
+
+        <FrameLayout
+            android:id="@+id/fragment_layout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/toolbar"
+            android:layout_above="@+id/bottomBar" />
+
+        <me.ibrahimsn.lib.SmoothBottomBar
+            android:id="@+id/bottomBar"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_alignParentBottom="true"
+            app:backgroundColor="@color/placeholder"
+            app:badgeColor="@color/colorBadge"
+            app:corners="top_left|bottom_right"
+            app:iconSize="@dimen/_18sdp"
+            app:iconTint="#C8FFFFFF"
+            app:iconTintActive="#FFFFFF"
+            app:indicatorColor="#2DFFFFFF"
+            app:indicatorRadius="@dimen/_50sdp"
+            app:itemFontFamily="@font/poppins_medium"
+            app:itemPadding="10dp"
+            app:menu="@menu/menu_bottom"
+            app:sideMargins="10dp"
+            app:textColor="@color/colorTextPrimary"
+            app:textSize="14sp" />
+
+    </RelativeLayout>
+
+    <!-- LEFT SIDE DRAWER -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationView"
+        android:layout_width="@dimen/_280sdp"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:headerLayout="@layout/drawer_header"
+        app:itemTextColor="@color/black"
+        app:itemIconTint="@color/btnBackground"
+        app:itemBackground="@drawable/nav_item_bg"
+        app:itemIconPadding="@dimen/_16sdp"
+        app:itemHorizontalPadding="@dimen/_16sdp"
+        app:itemTextAppearance="@style/DrawerItemText"
+        app:menu="@menu/drawer_menu"/>
+
+
+
+</androidx.drawerlayout.widget.DrawerLayout>

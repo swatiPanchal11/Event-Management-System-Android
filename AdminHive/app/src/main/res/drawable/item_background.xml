@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Shadow Layer -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white"/>
+            <corners android:radius="@dimen/_8sdp"/>
+            <padding
+                android:left="@dimen/_4sdp"
+                android:top="@dimen/_4sdp"
+                android:right="@dimen/_4sdp"
+                android:bottom="@dimen/_4sdp"/>
+        </shape>
+    </item>
+
+    <!-- Main Card Layer -->
+    <item android:top="@dimen/_2sdp" android:left="@dimen/_2sdp">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white"/>
+            <corners android:radius="@dimen/_8sdp"/>
+            <stroke
+                android:width="@dimen/_1sdp"
+                android:color="@color/btnBackground"/>
+        </shape>
+    </item>
+
+</layer-list>

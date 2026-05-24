@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "365936901083",
+    "project_id": "eventsystemproject",
+    "storage_bucket": "eventsystemproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:365936901083:android:eb3e8e8be256e39fb0c5fe",
+        "android_client_info": {
+          "package_name": "com.netratechnosys.eventhive"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDwPuLoe6eOslkjJnJBnvaK0bnjmOqkkhs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,17 @@
+<!-- res/drawable/ic_play_circle.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Circle -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M12,2A10,10 0 1,1 2,12 10,10 0 0,1 12,2Z"/>
+
+    <!-- Play -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M10,8L16,12L10,16Z"/>
+</vector>

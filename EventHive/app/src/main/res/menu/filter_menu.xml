@@ -1,0 +1,8 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/filter_date"
+        android:title="Date"/>
+    <item
+        android:id="@+id/filter_location"
+        android:title="Location"/>
+</menu>

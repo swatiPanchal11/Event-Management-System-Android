@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <dimen name="_12sdp" tools:ignore="ResourceCycle">@dimen/_12sdp</dimen>
+    <dimen name="_10sdp" tools:ignore="ResourceCycle">@dimen/_10sdp</dimen>
+
+</resources>
