@@ -2,7 +2,7 @@
 .gradle/
 build/
 
-# Local config
+# Local configuration
 local.properties
 
 # Android Studio
@@ -15,14 +15,24 @@ local.properties
 # Logs
 *.log
 
-# OS
+# OS files
 .DS_Store
 Thumbs.db
+
+# APK / AAB
+*.apk
+*.aab
 
 # Firebase
 google-services.json
 
-# Generated
+# Captures
 captures/
+
+# Generated
 .externalNativeBuild/
 .cxx/
+
+# Keystore
+*.jks
+*.keystore
